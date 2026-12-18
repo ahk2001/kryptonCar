@@ -1,9 +1,9 @@
 <!DOCTYPE html>
-<html lang="pt-BR" class="scroll-smooth bg-[#050506] text-white">
+<html lang="es" class="scroll-smooth bg-[#050506] text-white">
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Krypton Car — Estética Automotiva Ultra-Premium</title>
+  <title data-i18n="page.title">Krypton Car — Estética Automotriz Ultra-Premium</title>
   <link rel="icon" type="image/webp" href="assets/img/favicon.webp">
   
   <!-- Fontes Google: Space Grotesk (Títulos Modernos) e Inter (Corpo Sofisticado) -->
@@ -38,38 +38,43 @@
 
   <!-- Cursor Minimalista Dinâmico -->
   <div id="custom-cursor" class="hidden lg:block"></div>
-  <div id="custom-cursor-ring" class="hidden lg:block"></div>
+  <div id="custom-cursor-ring" class="hidden lg:block" data-clean-label="LIMPIAR"></div>
 
   <!-- [ HEADER: Menu Superior Estilo macOS Finder Tab ] -->
-  <header id="main-header" class="fixed top-0 left-1/2 -translate-x-1/2 w-[calc(100%-32px)] md:w-[calc(100%-64px)] max-w-6xl z-50 py-4 px-6 md:px-8 flex justify-between items-center mac-header-tab">
+  <header id="main-header" class="fixed top-0 left-1/2 -translate-x-1/2 w-[calc(100%-24px)] sm:w-[calc(100%-32px)] md:w-[calc(100%-64px)] max-w-6xl z-50 py-3.5 md:py-4 px-4 sm:px-6 md:px-8 flex justify-between items-center gap-2 mac-header-tab">
     <!-- Canto Esquerdo: Mac Controls & Logo -->
-    <div class="flex items-center">
-      <div class="mac-dot-container hidden sm:flex items-center gap-1.5 mr-6">
+    <div class="flex items-center shrink-0">
+      <div class="mac-dot-container hidden lg:flex items-center gap-1.5 mr-6">
         <span class="mac-dot bg-[#FF5F56]"></span>
         <span class="mac-dot bg-[#FFBD2E]"></span>
         <span class="mac-dot bg-[#27C93F]"></span>
       </div>
       <!-- Logo -->
       <a href="#" class="flex items-center gap-2 hoverable select-none">
-        <img src="assets/img/logo branca.webp" alt="Krypton Car Logo" class="h-5 transition-transform duration-300 hover:scale-102">
+        <img src="assets/img/logo branca.webp" alt="Krypton Car Logo" class="h-4 sm:h-5 transition-transform duration-300 hover:scale-102">
       </a>
     </div>
 
     <!-- Nav Links (Desktop) -->
-    <nav class="hidden md:flex items-center gap-8 font-title text-[10px] tracking-[0.25em] uppercase text-mutedPlat">
-      <a href="#hero" class="hoverable hover:text-white transition-colors duration-300">Início</a>
-      <a href="#manifesto" class="hoverable hover:text-white transition-colors duration-300">Manifesto</a>
-      <a href="#servicos" class="hoverable hover:text-white transition-colors duration-300">Serviços</a>
-      <a href="#anatomia" class="hoverable hover:text-white transition-colors duration-300">Anatomia</a>
-      <a href="#experiencia-cinema" class="hoverable hover:text-white transition-colors duration-300">Filme</a>
-      <a href="#agendamento" class="hoverable hover:text-white transition-colors duration-300">Agendamento</a>
-      <a href="#contato" class="hoverable hover:text-white transition-colors duration-300">Contato</a>
+    <nav class="hidden lg:flex items-center gap-6 xl:gap-8 font-title text-[10px] tracking-[0.22em] uppercase text-mutedPlat">
+      <a href="#hero" data-i18n="nav.home" class="hoverable hover:text-white transition-colors duration-300">Inicio</a>
+      <a href="#manifesto" data-i18n="nav.manifesto" class="hoverable hover:text-white transition-colors duration-300">Manifiesto</a>
+      <a href="#servicos" data-i18n="nav.services" class="hoverable hover:text-white transition-colors duration-300">Servicios</a>
+      <a href="#anatomia" data-i18n="nav.anatomy" class="hoverable hover:text-white transition-colors duration-300">Anatomía</a>
+      <a href="#experiencia-cinema" data-i18n="nav.film" class="hoverable hover:text-white transition-colors duration-300">Film</a>
+      <a href="#agendamento" data-i18n="nav.booking" class="hoverable hover:text-white transition-colors duration-300">Reserva</a>
+      <a href="#contato" data-i18n="nav.contact" class="hoverable hover:text-white transition-colors duration-300">Contacto</a>
     </nav>
 
-    <!-- Botão de Agendamento Magnético -->
-    <div>
-      <a href="#agendamento" id="magnetic-header-btn" class="hoverable btn-cobre-outline text-[9px] tracking-[0.2em] uppercase font-title py-2 px-5 rounded-full inline-block">
-        Reservar Agora
+    <!-- Seletor de Idioma + Botão de Agendamento Magnético -->
+    <div class="flex items-center gap-2 sm:gap-3 shrink-0">
+      <div id="lang-switcher" class="flex items-center bg-white/5 border border-white/10 rounded-full p-0.5 font-title text-[8px] sm:text-[9px] tracking-[0.12em] uppercase" role="group" aria-label="Selector de idioma">
+        <button type="button" data-lang="es" class="lang-btn hoverable px-2 sm:px-2.5 py-1 rounded-full transition-all duration-300 bg-kryptonAmber text-absBlack font-bold">ES</button>
+        <button type="button" data-lang="pt" class="lang-btn hoverable px-2 sm:px-2.5 py-1 rounded-full transition-all duration-300 text-mutedPlat hover:text-white">PT</button>
+        <button type="button" data-lang="en" class="lang-btn hoverable px-2 sm:px-2.5 py-1 rounded-full transition-all duration-300 text-mutedPlat hover:text-white">EN</button>
+      </div>
+      <a href="#agendamento" id="magnetic-header-btn" data-i18n="nav.cta" class="hoverable btn-cobre-outline text-[8px] sm:text-[9px] tracking-[0.18em] uppercase font-title py-1.5 sm:py-2 px-3 sm:px-5 rounded-full inline-block whitespace-nowrap">
+        Reservar Ahora
       </a>
     </div>
   </header>
@@ -93,7 +98,7 @@
 
     <!-- Conteúdo Superior da Hero (Slogan Minimalista) -->
     <div class="relative z-30 w-full max-w-5xl mx-auto flex flex-col items-center text-center pt-8">
-      <h1 id="hero-title" class="font-title font-light text-white/90 text-sm md:text-base lg:text-lg tracking-[0.28em] uppercase opacity-0 translate-y-4 transition-all duration-1000 delay-200 hero-slogan-main leading-relaxed mb-6">
+      <h1 id="hero-title" data-i18n-html="hero.title" class="font-title font-light text-white/90 text-sm md:text-base lg:text-lg tracking-[0.28em] uppercase opacity-0 translate-y-4 transition-all duration-1000 delay-200 hero-slogan-main leading-relaxed mb-6">
         Descubra o verdadeiro <span class="text-metallic-cobre italic font-normal">brilho</span> do seu automóvel.
       </h1>
     </div>
@@ -101,13 +106,13 @@
     <!-- Container do Botão Limpar Mobile na base da Hero, abaixo do carro -->
     <div class="relative z-30 mt-auto w-full flex justify-center pb-6 md:hidden">
       <button id="open-cleaning-popup-btn" class="opacity-0 translate-y-4 transition-all duration-500 px-5 py-2.5 border border-white/10 hover:border-kryptonAmber/40 hover:bg-white/5 bg-transparent text-zinc-400 hover:text-white rounded-full text-[9px] font-title uppercase tracking-[0.2em] flex items-center justify-center hover:scale-102 active:scale-98 hover:shadow-[0_0_15px_rgba(218,104,21,0.15)] duration-300">
-        <span>Interagir e Limpar</span>
+        <span data-i18n="hero.mobileCleanBtn">Interagir e Limpar</span>
       </button>
     </div>
 
     <!-- Botão Sujar Novamente -->
     <div id="reset-dirty-container" class="absolute bottom-10 left-1/2 -translate-x-1/2 z-30 transition-all duration-500 opacity-0 pointer-events-none hidden md:block">
-      <button id="reset-dirty-btn" class="hoverable px-4 py-2 border border-white/10 bg-black/40 hover:bg-black/80 hover:border-kryptonAmber/40 text-mutedPlat hover:text-white rounded-full text-[10px] font-title uppercase tracking-widest transition-all">
+      <button id="reset-dirty-btn" data-i18n="hero.resetBtn" class="hoverable px-4 py-2 border border-white/10 bg-black/40 hover:bg-black/80 hover:border-kryptonAmber/40 text-mutedPlat hover:text-white rounded-full text-[10px] font-title uppercase tracking-widest transition-all">
         [ Sujar Novamente ]
       </button>
     </div>
@@ -119,7 +124,7 @@
   <section id="manifesto" class="relative min-h-screen w-full bg-absBlack flex flex-col justify-center py-24 px-6 md:px-12">
     <div class="w-full max-w-4xl mx-auto text-left">
       <div class="w-12 h-[1px] bg-kryptonAmber/30 mb-8"></div>
-      <span class="font-title text-[10px] text-kryptonAmber tracking-[0.3em] uppercase mb-6 block">// NOSSA FILOSOFIA</span>
+      <span data-i18n="manifesto.kicker" class="font-title text-[10px] text-kryptonAmber tracking-[0.3em] uppercase mb-6 block">// NOSSA FILOSOFIA</span>
 
       <h2 id="manifesto-text-container" class="font-title text-xl md:text-3xl lg:text-4xl font-bold leading-relaxed text-left select-none mb-12">
         <!-- As palavras serão carregadas e animadas no scroll via JS -->
@@ -128,10 +133,10 @@
       <!-- Seletor de Abas Minimalistas para Vertentes -->
       <div class="border-t border-white/5 pt-8">
         <div class="flex gap-8 border-b border-white/5 pb-4 font-title text-xs tracking-wider uppercase">
-          <button onclick="switchTab('artesanal')" id="tab-btn-artesanal" class="hoverable pb-4 border-b-2 border-kryptonAmber text-white transition-all">
+          <button onclick="switchTab('artesanal')" id="tab-btn-artesanal" data-i18n="manifesto.tabArtesanal" class="hoverable pb-4 border-b-2 border-kryptonAmber text-white transition-all">
             Cuidado Artesanal
           </button>
-          <button onclick="switchTab('premium')" id="tab-btn-premium" class="hoverable pb-4 border-b-2 border-transparent text-mutedPlat hover:text-white transition-all">
+          <button onclick="switchTab('premium')" id="tab-btn-premium" data-i18n="manifesto.tabPremium" class="hoverable pb-4 border-b-2 border-transparent text-mutedPlat hover:text-white transition-all">
             Proteção Premium
           </button>
         </div>
@@ -152,8 +157,8 @@
   <section id="servicos" class="relative py-24 bg-absBlack border-t border-white/5 overflow-hidden">
     <div class="w-full max-w-6xl mx-auto px-6 md:px-12 mb-12">
       <div class="w-12 h-[1px] bg-kryptonAmber/30 mb-8"></div>
-      <span class="font-title text-[10px] text-kryptonAmber tracking-[0.3em] uppercase mb-4 block">// NOSSOS SERVIÇOS</span>
-      <h2 class="font-title text-3xl md:text-5xl font-bold uppercase tracking-tight text-white">
+      <span data-i18n="services.kicker" class="font-title text-[10px] text-kryptonAmber tracking-[0.3em] uppercase mb-4 block">// NOSSOS SERVIÇOS</span>
+      <h2 data-i18n="services.title" class="font-title text-3xl md:text-5xl font-bold uppercase tracking-tight text-white">
         Especialidades Krypton
       </h2>
     </div>
@@ -163,77 +168,77 @@
       <div class="services-track">
         <!-- Loop 1 -->
         <div class="service-card hoverable">
-          <img src="assets/img/Revitalização de Faróis.png" alt="Revitalização de Faróis" class="service-card-img">
+          <img src="assets/img/Revitalização de Faróis.png" alt="Revitalização de Faróis" data-i18n-alt="services.items.headlights" class="service-card-img">
           <div class="service-card-overlay">
-            <h4 class="service-card-title">Revitalização de Faróis</h4>
+            <h4 class="service-card-title" data-i18n="services.items.headlights">Revitalização de Faróis</h4>
           </div>
         </div>
         <div class="service-card hoverable">
-          <img src="assets/img/Polimento Comercial.png" alt="Polimento Comercial" class="service-card-img">
+          <img src="assets/img/Polimento Comercial.png" alt="Polimento Comercial" data-i18n-alt="services.items.polishing" class="service-card-img">
           <div class="service-card-overlay">
-            <h4 class="service-card-title">Polimento Comercial</h4>
+            <h4 class="service-card-title" data-i18n="services.items.polishing">Polimento Comercial</h4>
           </div>
         </div>
         <div class="service-card hoverable">
-          <img src="assets/img/Oxigenização com Ozônio.png" alt="Oxigenização com Ozônio" class="service-card-img">
+          <img src="assets/img/Oxigenização com Ozônio.png" alt="Oxigenização com Ozônio" data-i18n-alt="services.items.ozone" class="service-card-img">
           <div class="service-card-overlay">
-            <h4 class="service-card-title">Oxigenação com Ozônio</h4>
+            <h4 class="service-card-title" data-i18n="services.items.ozone">Oxigenação com Ozônio</h4>
           </div>
         </div>
         <div class="service-card hoverable">
-          <img src="assets/img/lavagemcompleta.png" alt="Lavagem Completa" class="service-card-img">
+          <img src="assets/img/lavagemcompleta.png" alt="Lavagem Completa" data-i18n-alt="services.items.fullwash" class="service-card-img">
           <div class="service-card-overlay">
-            <h4 class="service-card-title">Lavagem Completa</h4>
+            <h4 class="service-card-title" data-i18n="services.items.fullwash">Lavagem Completa</h4>
           </div>
         </div>
         <div class="service-card hoverable">
-          <img src="assets/img/Lavagem Técnica de Motor.png" alt="Lavagem Técnica de Motor" class="service-card-img">
+          <img src="assets/img/Lavagem Técnica de Motor.png" alt="Lavagem Técnica de Motor" data-i18n-alt="services.items.engine" class="service-card-img">
           <div class="service-card-overlay">
-            <h4 class="service-card-title">Lavagem Técnica de Motor</h4>
+            <h4 class="service-card-title" data-i18n="services.items.engine">Lavagem Técnica de Motor</h4>
           </div>
         </div>
         <div class="service-card hoverable">
-          <img src="assets/img/Higienização Interna.png" alt="Higienização Interna" class="service-card-img">
+          <img src="assets/img/Higienização Interna.png" alt="Higienização Interna" data-i18n-alt="services.items.interior" class="service-card-img">
           <div class="service-card-overlay">
-            <h4 class="service-card-title">Higienização Interna</h4>
+            <h4 class="service-card-title" data-i18n="services.items.interior">Higienização Interna</h4>
           </div>
         </div>
 
         <!-- Loop 2 (Duplicado para efeito infinito contínuo) -->
         <div class="service-card hoverable">
-          <img src="assets/img/Revitalização de Faróis.png" alt="Revitalização de Faróis" class="service-card-img">
+          <img src="assets/img/Revitalização de Faróis.png" alt="Revitalização de Faróis" data-i18n-alt="services.items.headlights" class="service-card-img">
           <div class="service-card-overlay">
-            <h4 class="service-card-title">Revitalização de Faróis</h4>
+            <h4 class="service-card-title" data-i18n="services.items.headlights">Revitalização de Faróis</h4>
           </div>
         </div>
         <div class="service-card hoverable">
-          <img src="assets/img/Polimento Comercial.png" alt="Polimento Comercial" class="service-card-img">
+          <img src="assets/img/Polimento Comercial.png" alt="Polimento Comercial" data-i18n-alt="services.items.polishing" class="service-card-img">
           <div class="service-card-overlay">
-            <h4 class="service-card-title">Polimento Comercial</h4>
+            <h4 class="service-card-title" data-i18n="services.items.polishing">Polimento Comercial</h4>
           </div>
         </div>
         <div class="service-card hoverable">
-          <img src="assets/img/Oxigenização com Ozônio.png" alt="Oxigenização com Ozônio" class="service-card-img">
+          <img src="assets/img/Oxigenização com Ozônio.png" alt="Oxigenização com Ozônio" data-i18n-alt="services.items.ozone" class="service-card-img">
           <div class="service-card-overlay">
-            <h4 class="service-card-title">Oxigenação com Ozônio</h4>
+            <h4 class="service-card-title" data-i18n="services.items.ozone">Oxigenação com Ozônio</h4>
           </div>
         </div>
         <div class="service-card hoverable">
-          <img src="assets/img/lavagemcompleta.png" alt="Lavagem Completa" class="service-card-img">
+          <img src="assets/img/lavagemcompleta.png" alt="Lavagem Completa" data-i18n-alt="services.items.fullwash" class="service-card-img">
           <div class="service-card-overlay">
-            <h4 class="service-card-title">Lavagem Completa</h4>
+            <h4 class="service-card-title" data-i18n="services.items.fullwash">Lavagem Completa</h4>
           </div>
         </div>
         <div class="service-card hoverable">
-          <img src="assets/img/Lavagem Técnica de Motor.png" alt="Lavagem Técnica de Motor" class="service-card-img">
+          <img src="assets/img/Lavagem Técnica de Motor.png" alt="Lavagem Técnica de Motor" data-i18n-alt="services.items.engine" class="service-card-img">
           <div class="service-card-overlay">
-            <h4 class="service-card-title">Lavagem Técnica de Motor</h4>
+            <h4 class="service-card-title" data-i18n="services.items.engine">Lavagem Técnica de Motor</h4>
           </div>
         </div>
         <div class="service-card hoverable">
-          <img src="assets/img/Higienização Interna.png" alt="Higienização Interna" class="service-card-img">
+          <img src="assets/img/Higienização Interna.png" alt="Higienização Interna" data-i18n-alt="services.items.interior" class="service-card-img">
           <div class="service-card-overlay">
-            <h4 class="service-card-title">Higienização Interna</h4>
+            <h4 class="service-card-title" data-i18n="services.items.interior">Higienização Interna</h4>
           </div>
         </div>
       </div>
@@ -246,11 +251,11 @@
   <section id="anatomia" class="relative min-h-screen w-full bg-carbonGray/50 py-12 md:py-24 px-6 md:px-12 flex flex-col justify-start md:justify-center items-center border-y border-white/5 overflow-hidden">
     <!-- Cabeçalho Centralizado -->
     <div class="w-full max-w-4xl mx-auto text-center mb-6 md:mb-16 z-10">
-      <span class="font-title text-[10px] text-kryptonAmber tracking-[0.3em] uppercase mb-4 block">// INSPEÇÃO INTERATIVA</span>
-      <h3 class="font-title text-3xl md:text-5xl font-bold uppercase tracking-tight text-white mb-6">
+      <span data-i18n="anatomy.kicker" class="font-title text-[10px] text-kryptonAmber tracking-[0.3em] uppercase mb-4 block">// INSPEÇÃO INTERATIVA</span>
+      <h3 data-i18n="anatomy.title" class="font-title text-3xl md:text-5xl font-bold uppercase tracking-tight text-white mb-6">
         Anatomia do Cuidado
       </h3>
-      <p class="font-body text-xs md:text-sm text-mutedPlat max-w-2xl mx-auto leading-relaxed">
+      <p data-i18n="anatomy.subtitle" class="font-body text-xs md:text-sm text-mutedPlat max-w-2xl mx-auto leading-relaxed">
         Observe a precisão de cada componente. Role a página para fazer o carro se posicionar no centro e clique nos hotspots interativos para revelar detalhes de cada serviço.
       </p>
     </div>
@@ -267,10 +272,10 @@
         </button>
         <div id="popover-capo" class="hotspot-popover w-[310px]">
           <h4 class="font-title text-xs font-bold text-white uppercase mb-2 border-b border-white/5 pb-2 flex justify-between gap-2">
-            <span>Correção de Pintura & Vitrificação</span>
-            <span class="text-kryptonAmber whitespace-nowrap">[ BRILHO ]</span>
+            <span data-i18n="anatomy.hotspots.capo.title">Correção de Pintura & Vitrificação</span>
+            <span data-i18n="anatomy.hotspots.capo.tag" class="text-kryptonAmber whitespace-nowrap">[ BRILHO ]</span>
           </h4>
-          <p class="font-body text-[11px] text-mutedPlat leading-relaxed">
+          <p data-i18n="anatomy.hotspots.capo.desc" class="font-body text-[11px] text-mutedPlat leading-relaxed">
             Eliminamos micro-riscos e aplicamos uma barreira cerâmica de alta tecnologia. O resultado é um brilho tridimensional com efeito hidrofóbico, protegendo a pintura contra agentes químicos, raios UV e seiva de árvores.
           </p>
         </div>
@@ -284,10 +289,10 @@
         </button>
         <div id="popover-parabrisa" class="hotspot-popover w-[310px]">
           <h4 class="font-title text-xs font-bold text-white uppercase mb-2 border-b border-white/5 pb-2 flex justify-between gap-2">
-            <span>Cristalização de Vidros</span>
-            <span class="text-kryptonAmber whitespace-nowrap">[ VISIBILIDADE ]</span>
+            <span data-i18n="anatomy.hotspots.parabrisa.title">Cristalização de Vidros</span>
+            <span data-i18n="anatomy.hotspots.parabrisa.tag" class="text-kryptonAmber whitespace-nowrap">[ VISIBILIDADE ]</span>
           </h4>
-          <p class="font-body text-[11px] text-mutedPlat leading-relaxed">
+          <p data-i18n="anatomy.hotspots.parabrisa.desc" class="font-body text-[11px] text-mutedPlat leading-relaxed">
             Um tratamento repelente de água avançado para os vidros. Em dias de chuva pesada, as gotas deslizam facilmente com o vento, garantindo total nitidez, segurança e facilidade na limpeza de sujeiras do dia a dia.
           </p>
         </div>
@@ -301,10 +306,10 @@
         </button>
         <div id="popover-teto" class="hotspot-popover w-[310px]">
           <h4 class="font-title text-xs font-bold text-white uppercase mb-2 border-b border-white/5 pb-2 flex justify-between gap-2">
-            <span>Higienização Interna Detalhada</span>
-            <span class="text-kryptonAmber whitespace-nowrap">[ SAÚDE ]</span>
+            <span data-i18n="anatomy.hotspots.teto.title">Higienização Interna Detalhada</span>
+            <span data-i18n="anatomy.hotspots.teto.tag" class="text-kryptonAmber whitespace-nowrap">[ SAÚDE ]</span>
           </h4>
-          <p class="font-body text-[11px] text-mutedPlat leading-relaxed">
+          <p data-i18n="anatomy.hotspots.teto.desc" class="font-body text-[11px] text-mutedPlat leading-relaxed">
             Muito além de uma simples aspiração. Realizamos a higienização profunda de estofados, hidratação de couros e eliminação de fungos e bactérias por oxi-sanitização, devolvendo aquele aspecto e cheiro de carro novo.
           </p>
         </div>
@@ -318,10 +323,10 @@
         </button>
         <div id="popover-traseira" class="hotspot-popover w-[310px]">
           <h4 class="font-title text-xs font-bold text-white uppercase mb-2 border-b border-white/5 pb-2 flex justify-between gap-2">
-            <span>Revitalização de Plásticos & Lanternas</span>
-            <span class="text-kryptonAmber whitespace-nowrap">[ DETALHES ]</span>
+            <span data-i18n="anatomy.hotspots.traseira.title">Revitalização de Plásticos & Lanternas</span>
+            <span data-i18n="anatomy.hotspots.traseira.tag" class="text-kryptonAmber whitespace-nowrap">[ DETALHES ]</span>
           </h4>
-          <p class="font-body text-[11px] text-mutedPlat leading-relaxed">
+          <p data-i18n="anatomy.hotspots.traseira.desc" class="font-body text-[11px] text-mutedPlat leading-relaxed">
             As lanternas traseiras e os plásticos externos sofrem com a ação do tempo. Protegemos e restauramos o tom original das peças externas com selantes específicos, evitando o ressecamento e o visual esbrançado.
           </p>
         </div>
@@ -335,10 +340,10 @@
         </button>
         <div id="popover-roda" class="hotspot-popover w-[310px]">
           <h4 class="font-title text-xs font-bold text-white uppercase mb-2 border-b border-white/5 pb-2 flex justify-between gap-2">
-            <span>Detalhamento de Rodas & Remoção Ferrosa</span>
-            <span class="text-kryptonAmber whitespace-nowrap">[ RODAS ]</span>
+            <span data-i18n="anatomy.hotspots.roda.title">Detalhamento de Rodas & Remoção Ferrosa</span>
+            <span data-i18n="anatomy.hotspots.roda.tag" class="text-kryptonAmber whitespace-nowrap">[ RODAS ]</span>
           </h4>
-          <p class="font-body text-[11px] text-mutedPlat leading-relaxed">
+          <p data-i18n="anatomy.hotspots.roda.desc" class="font-body text-[11px] text-mutedPlat leading-relaxed">
             A fuligem dos freios acumula e danifica o acabamento das rodas. Fazemos uma limpeza química detalhada para remover toda a contaminação ferrosa, finalizando com proteção térmica que repele a sujeira por muito mais tempo.
           </p>
         </div>
@@ -392,7 +397,7 @@
     <div class="relative z-20 w-full max-w-4xl mx-auto flex flex-col items-center text-center">
       
       <!-- Indicador da Seção -->
-      <span class="font-title text-[10px] text-kryptonAmber tracking-[0.3em] uppercase mb-4 block">// DEPOIMENTOS EXCLUSIVOS</span>
+      <span data-i18n="feedbacks.kicker" class="font-title text-[10px] text-kryptonAmber tracking-[0.3em] uppercase mb-4 block">// DEPOIMENTOS EXCLUSIVOS</span>
 
       <!-- Estrelas de Avaliação -->
       <div class="flex gap-1.5 mb-8">
@@ -408,7 +413,7 @@
         
         <!-- Feedback 1 -->
         <div class="feedback-card opacity-100 scale-100 absolute transition-all duration-700 ease-in-out w-full flex flex-col justify-center items-center text-center" data-feedback-index="0">
-          <blockquote class="font-body text-center mx-auto text-[13px] sm:text-base md:text-xl font-light text-white/90 leading-relaxed max-w-3xl italic">
+          <blockquote data-i18n="feedbacks.items.0.quote" class="font-body text-center mx-auto text-[13px] sm:text-base md:text-xl font-light text-white/90 leading-relaxed max-w-3xl italic">
             "Eu sou extremamente exigente com meu Porsche. Já passei por vários estúdios, mas o cuidado artesanal que recebi aqui foi sem igual. A correção de pintura removeu marcas que eu achava permanentes. O carro parece ter saído da fábrica hoje."
           </blockquote>
           <cite class="not-italic block mt-4 md:mt-6 text-center mx-auto">
@@ -419,7 +424,7 @@
  
         <!-- Feedback 2 -->
         <div class="feedback-card opacity-0 scale-95 translate-y-2 pointer-events-none absolute transition-all duration-700 ease-in-out w-full flex flex-col justify-center items-center text-center" data-feedback-index="1">
-          <blockquote class="font-body text-center mx-auto text-[13px] sm:text-base md:text-xl font-light text-white/90 leading-relaxed max-w-3xl italic">
+          <blockquote data-i18n="feedbacks.items.1.quote" class="font-body text-center mx-auto text-[13px] sm:text-base md:text-xl font-light text-white/90 leading-relaxed max-w-3xl italic">
             "O atendimento deles é fantástico do início ao fim. Eles explicaram detalhadamente cada etapa da vitrificação. O efeito hidrofóbico na chuva é impressionante, a sujeira simplesmente não gruda. Vale cada centavo pela paz de espírito."
           </blockquote>
           <cite class="not-italic block mt-4 md:mt-6 text-center mx-auto">
@@ -430,7 +435,7 @@
  
         <!-- Feedback 3 -->
         <div class="feedback-card opacity-0 scale-95 translate-y-2 pointer-events-none absolute transition-all duration-700 ease-in-out w-full flex flex-col justify-center items-center text-center" data-feedback-index="2">
-          <blockquote class="font-body text-center mx-auto text-[13px] sm:text-base md:text-xl font-light text-white/90 leading-relaxed max-w-3xl italic">
+          <blockquote data-i18n="feedbacks.items.2.quote" class="font-body text-center mx-auto text-[13px] sm:text-base md:text-xl font-light text-white/90 leading-relaxed max-w-3xl italic">
             "Impressionado com a higienização detalhada. Como médico, prezo muito pela saúde e assepsia. O couro do meu utilitário foi hidratado com produtos premium, e o cheiro original de couro novo retornou sem aquele odor forte de químicos baratos."
           </blockquote>
           <cite class="not-italic block mt-4 md:mt-6 text-center mx-auto">
@@ -441,7 +446,7 @@
  
         <!-- Feedback 4 -->
         <div class="feedback-card opacity-0 scale-95 translate-y-2 pointer-events-none absolute transition-all duration-700 ease-in-out w-full flex flex-col justify-center items-center text-center" data-feedback-index="3">
-          <blockquote class="font-body text-center mx-auto text-[13px] sm:text-base md:text-xl font-light text-white/90 leading-relaxed max-w-3xl italic">
+          <blockquote data-i18n="feedbacks.items.3.quote" class="font-body text-center mx-auto text-[13px] sm:text-base md:text-xl font-light text-white/90 leading-relaxed max-w-3xl italic">
             "Deixei meu clássico para uma revitalização completa antes de um encontro de colecionadores. A dedicação e o respeito deles com a história do carro foram comoventes. O brilho tridimensional sob o sol chamou a atenção de todos."
           </blockquote>
           <cite class="not-italic block mt-4 md:mt-6 text-center mx-auto">
@@ -483,11 +488,11 @@
     <div class="relative z-10 w-full max-w-6xl">
       <!-- Header da Seção -->
       <div class="text-center mb-16">
-        <span class="font-title text-[10px] text-kryptonAmber tracking-[0.3em] uppercase mb-4 block font-semibold animate-pulse">// COCKPIT DE AGENDAMENTO</span>
-        <h2 class="font-title text-3xl md:text-5xl font-bold uppercase tracking-tight text-white mb-4">
+        <span data-i18n="booking.kicker" class="font-title text-[10px] text-kryptonAmber tracking-[0.3em] uppercase mb-4 block font-semibold animate-pulse">// COCKPIT DE AGENDAMENTO</span>
+        <h2 data-i18n="booking.title" class="font-title text-3xl md:text-5xl font-bold uppercase tracking-tight text-white mb-4">
           Agende sua limpeza
         </h2>
-        <p class="font-body text-xs md:text-sm text-mutedPlat max-w-xl mx-auto leading-relaxed">
+        <p data-i18n="booking.subtitle" class="font-body text-xs md:text-sm text-mutedPlat max-w-xl mx-auto leading-relaxed">
           Calibre os parâmetros do seu atendimento. Após preencher toda a telemetria, acione o botão de ignição para confirmar sua reserva.
         </p>
       </div>
@@ -499,7 +504,7 @@
         <div id="cockpit-panel" class="w-full grid grid-cols-1 lg:grid-cols-12 gap-8 glass-panel p-6 md:p-10 rounded-3xl border border-white/10 relative overflow-hidden transition-all duration-700">
           <!-- Decorador de LED de Status no Canto -->
           <div class="absolute top-4 right-4 flex items-center gap-2">
-            <span class="font-title text-[8px] text-mutedPlat tracking-[0.1em]">SYSTEM ONLINE</span>
+            <span data-i18n="booking.systemOnline" class="font-title text-[8px] text-mutedPlat tracking-[0.1em]">SYSTEM ONLINE</span>
             <span class="w-2 h-2 rounded-full bg-emerald-500 animate-ping"></span>
           </div>
 
@@ -510,16 +515,16 @@
             <div>
               <h3 class="font-title text-[10px] tracking-[0.2em] uppercase text-white/50 mb-3 flex items-center gap-2">
                 <span class="w-1.5 h-1.5 rounded-full bg-kryptonAmber"></span>
-                01. Identificação do Piloto
+                <span data-i18n="booking.step1Title">01. Identificação do Piloto</span>
               </h3>
               <div class="grid grid-cols-1 md:grid-cols-2 gap-4">
                 <div class="relative">
-                  <label class="block font-title text-[9px] text-mutedPlat tracking-widest uppercase mb-1.5">Nome</label>
-                  <input type="text" id="inp-nome" class="w-full cockpit-input py-2.5 px-4 text-xs text-white bg-[#121214]" placeholder="Seu nome">
+                  <label data-i18n="booking.firstName" class="block font-title text-[9px] text-mutedPlat tracking-widest uppercase mb-1.5">Nome</label>
+                  <input type="text" id="inp-nome" data-i18n-placeholder="booking.firstNamePh" class="w-full cockpit-input py-2.5 px-4 text-xs text-white bg-[#121214]" placeholder="Seu nome">
                 </div>
                 <div class="relative">
-                  <label class="block font-title text-[9px] text-mutedPlat tracking-widest uppercase mb-1.5">Sobrenome</label>
-                  <input type="text" id="inp-sobrenome" class="w-full cockpit-input py-2.5 px-4 text-xs text-white bg-[#121214]" placeholder="Seu sobrenome">
+                  <label data-i18n="booking.lastName" class="block font-title text-[9px] text-mutedPlat tracking-widest uppercase mb-1.5">Sobrenome</label>
+                  <input type="text" id="inp-sobrenome" data-i18n-placeholder="booking.lastNamePh" class="w-full cockpit-input py-2.5 px-4 text-xs text-white bg-[#121214]" placeholder="Seu sobrenome">
                 </div>
               </div>
             </div>
@@ -527,12 +532,12 @@
             <!-- Linha 2: Contato (E-mail, Telefone) -->
             <div class="grid grid-cols-1 md:grid-cols-2 gap-4">
               <div>
-                <label class="block font-title text-[9px] text-mutedPlat tracking-widest uppercase mb-1.5">E-mail</label>
-                <input type="email" id="inp-email" class="w-full cockpit-input py-2.5 px-4 text-xs text-white bg-[#121214]" placeholder="seu@email.com">
+                <label data-i18n="booking.email" class="block font-title text-[9px] text-mutedPlat tracking-widest uppercase mb-1.5">E-mail</label>
+                <input type="email" id="inp-email" data-i18n-placeholder="booking.emailPh" class="w-full cockpit-input py-2.5 px-4 text-xs text-white bg-[#121214]" placeholder="seu@email.com">
               </div>
               <div>
-                <label class="block font-title text-[9px] text-mutedPlat tracking-widest uppercase mb-1.5">Telefone</label>
-                <input type="tel" id="inp-telefone" class="w-full cockpit-input py-2.5 px-4 text-xs text-white bg-[#121214]" placeholder="(11) 99999-0000">
+                <label data-i18n="booking.phone" class="block font-title text-[9px] text-mutedPlat tracking-widest uppercase mb-1.5">Telefone</label>
+                <input type="tel" id="inp-telefone" data-i18n-placeholder="booking.phonePh" class="w-full cockpit-input py-2.5 px-4 text-xs text-white bg-[#121214]" placeholder="(11) 99999-0000">
               </div>
             </div>
 
@@ -540,31 +545,31 @@
             <div class="border-t border-white/5 pt-4">
                <h3 class="font-title text-[10px] tracking-[0.2em] uppercase text-white/50 mb-3 flex items-center gap-2">
                  <span class="w-1.5 h-1.5 rounded-full bg-kryptonAmber"></span>
-                 02. Calibração do Serviço
+                 <span data-i18n="booking.step2Title">02. Calibração do Serviço</span>
                </h3>
                <div class="grid grid-cols-1 md:grid-cols-2 gap-4">
                  <div>
-                   <label class="block font-title text-[9px] text-mutedPlat tracking-widest uppercase mb-1.5">Selecione o Serviço</label>
+                   <label data-i18n="booking.selectServiceLabel" class="block font-title text-[9px] text-mutedPlat tracking-widest uppercase mb-1.5">Selecione o Serviço</label>
                    <div class="relative" id="custom-select-servico">
                      <select id="sel-servico" class="hidden">
-                       <option value="" disabled selected>Escolha um serviço...</option>
-                       <option value="vitrificacao">Vitreous Protection (Vitrificação)</option>
-                       <option value="correcao">Paint Correction (Polimento Técnico)</option>
-                       <option value="detalhamento">Interior Detailing (Detalhamento Interno)</option>
+                       <option value="" disabled selected data-i18n="booking.selectServicePh">Escolha um serviço...</option>
+                       <option value="vitrificacao" data-i18n="booking.services.vitrificacao">Vitreous Protection (Vitrificação)</option>
+                       <option value="correcao" data-i18n="booking.services.correcao">Paint Correction (Polimento Técnico)</option>
+                       <option value="detalhamento" data-i18n="booking.services.detalhamento">Interior Detailing (Detalhamento Interno)</option>
                      </select>
                      <button type="button" class="dropdown-trigger w-full cockpit-input py-2.5 px-4 pr-10 text-xs text-white text-left flex justify-between items-center bg-[#121214]">
-                       <span class="selected-text text-zinc-500">Escolha um serviço...</span>
+                       <span class="selected-text text-zinc-500" data-i18n="booking.selectServicePh">Escolha um serviço...</span>
                        <span class="text-kryptonAmber text-[8px]">▼</span>
                      </button>
                      <div class="options-container absolute top-full left-0 w-full mt-1 bg-zinc-950 border border-white/10 rounded-lg hidden z-50 max-h-[200px] overflow-y-auto scrollbar-none shadow-2xl">
-                       <div class="option-item py-2.5 px-4 text-xs text-white/80 hover:bg-kryptonAmber hover:text-black cursor-pointer transition-all" data-value="vitrificacao">Vitreous Protection (Vitrificação)</div>
-                       <div class="option-item py-2.5 px-4 text-xs text-white/80 hover:bg-kryptonAmber hover:text-black cursor-pointer transition-all" data-value="correcao">Paint Correction (Polimento Técnico)</div>
-                       <div class="option-item py-2.5 px-4 text-xs text-white/80 hover:bg-kryptonAmber hover:text-black cursor-pointer transition-all" data-value="detalhamento">Interior Detailing (Detalhamento Interno)</div>
+                       <div class="option-item py-2.5 px-4 text-xs text-white/80 hover:bg-kryptonAmber hover:text-black cursor-pointer transition-all" data-value="vitrificacao" data-i18n="booking.services.vitrificacao">Vitreous Protection (Vitrificação)</div>
+                       <div class="option-item py-2.5 px-4 text-xs text-white/80 hover:bg-kryptonAmber hover:text-black cursor-pointer transition-all" data-value="correcao" data-i18n="booking.services.correcao">Paint Correction (Polimento Técnico)</div>
+                       <div class="option-item py-2.5 px-4 text-xs text-white/80 hover:bg-kryptonAmber hover:text-black cursor-pointer transition-all" data-value="detalhamento" data-i18n="booking.services.detalhamento">Interior Detailing (Detalhamento Interno)</div>
                      </div>
                    </div>
                  </div>
                  <div>
-                   <label class="block font-title text-[9px] text-mutedPlat tracking-widest uppercase mb-1.5">Selecione o Profissional</label>
+                   <label data-i18n="booking.selectProLabel" class="block font-title text-[9px] text-mutedPlat tracking-widest uppercase mb-1.5">Selecione o Profissional</label>
                    <div class="relative" id="custom-select-profissional">
                      <select id="sel-profissional" class="hidden" disabled>
                        <option value="" disabled selected>Selecione primeiro o serviço...</option>
@@ -584,7 +589,7 @@
             <div class="border-t border-white/5 pt-4">
               <h3 class="font-title text-[10px] tracking-[0.2em] uppercase text-white/50 mb-3 flex items-center gap-2">
                 <span class="w-1.5 h-1.5 rounded-full bg-kryptonAmber"></span>
-                03. Agenda & Cronometragem
+                <span data-i18n="booking.step3Title">03. Agenda & Cronometragem</span>
               </h3>
               <div class="grid grid-cols-1 md:grid-cols-12 gap-6">
                 <!-- Mini Calendário Customizado (7 colunas) -->
@@ -595,7 +600,13 @@
                     <button type="button" id="btn-next-month" class="text-xs hoverable text-mutedPlat hover:text-white">&gt;</button>
                   </div>
                   <div class="grid grid-cols-7 gap-1 text-center font-title text-[8px] text-mutedPlat uppercase tracking-widest mb-1">
-                    <div>Dom</div><div>Seg</div><div>Ter</div><div>Qua</div><div>Qui</div><div>Sex</div><div>Sáb</div>
+                    <div data-i18n="calendar.days.0">Dom</div>
+                    <div data-i18n="calendar.days.1">Seg</div>
+                    <div data-i18n="calendar.days.2">Ter</div>
+                    <div data-i18n="calendar.days.3">Qua</div>
+                    <div data-i18n="calendar.days.4">Qui</div>
+                    <div data-i18n="calendar.days.5">Sex</div>
+                    <div data-i18n="calendar.days.6">Sáb</div>
                   </div>
                   <div id="calendar-grid" class="grid grid-cols-7 gap-1 font-body text-xs text-center">
                     <!-- Injetado dinamicamente por JS -->
@@ -604,7 +615,7 @@
                 
                 <!-- Slots de Horários Customizados (5 colunas) -->
                 <div class="md:col-span-5 flex flex-col gap-2">
-                  <label class="block font-title text-[9px] text-mutedPlat tracking-widest uppercase mb-1.5">Horários Disponíveis</label>
+                  <label data-i18n="booking.availableHours" class="block font-title text-[9px] text-mutedPlat tracking-widest uppercase mb-1.5">Horários Disponíveis</label>
                   <div id="hours-grid" class="grid grid-cols-2 md:grid-cols-1 gap-2 max-h-[170px] overflow-y-auto pr-1">
                     <div class="text-[10px] font-title text-mutedPlat p-3 border border-white/5 rounded-lg text-center">Selecione o profissional e a data...</div>
                   </div>
@@ -619,7 +630,7 @@
             
             <!-- Telemetry Status Dial -->
             <div class="flex flex-col items-center">
-              <span class="font-title text-[9px] text-mutedPlat tracking-[0.2em] uppercase mb-4 font-semibold">// STATUS DA TELEMETRIA</span>
+              <span data-i18n="booking.telemetryKicker" class="font-title text-[9px] text-mutedPlat tracking-[0.2em] uppercase mb-4 font-semibold">// STATUS DA TELEMETRIA</span>
               
               <div class="relative w-36 h-36 flex items-center justify-center">
                 <!-- SVG Circular Progress Bar -->
@@ -639,15 +650,15 @@
             <!-- Diagnostics Checklist -->
             <div class="w-full bg-[#121214]/50 border border-white/5 p-4 rounded-xl text-left font-title text-[9px] uppercase tracking-wider flex flex-col gap-2 text-mutedPlat">
               <div id="check-pilot" class="flex justify-between items-center">
-                <span>01. Registro Piloto</span>
+                <span data-i18n="booking.checkPilot">01. Registro Piloto</span>
                 <span class="status-indicator text-red-500">PENDENTE</span>
               </div>
               <div id="check-calib" class="flex justify-between items-center">
-                <span>02. Calibração do Serviço</span>
+                <span data-i18n="booking.checkCalib">02. Calibração do Serviço</span>
                 <span class="status-indicator text-red-500">PENDENTE</span>
               </div>
               <div id="check-agenda" class="flex justify-between items-center">
-                <span>03. Data & Horário</span>
+                <span data-i18n="booking.checkAgenda">03. Data & Horário</span>
                 <span class="status-indicator text-red-500">PENDENTE</span>
               </div>
             </div>
@@ -661,9 +672,9 @@
                   <span class="font-title text-[6px] text-white/40 tracking-[0.1em]">STOP</span>
                 </span>
               </button>
-              <span class="font-title text-[8px] text-mutedPlat tracking-[0.2em] uppercase mt-3">Pressione Para Reservar</span>
+              <span data-i18n="booking.pressToBook" class="font-title text-[8px] text-mutedPlat tracking-[0.2em] uppercase mt-3">Pressione Para Reservar</span>
               
-              <button type="button" id="btn-show-my-bookings" class="hoverable font-title text-[8px] text-kryptonAmber/70 hover:text-kryptonAmber tracking-[0.2em] uppercase mt-4 underline decoration-kryptonAmber/30 hover:decoration-kryptonAmber transition-all">
+              <button type="button" id="btn-show-my-bookings" data-i18n="booking.myBookingsBtn" class="hoverable font-title text-[8px] text-kryptonAmber/70 hover:text-kryptonAmber tracking-[0.2em] uppercase mt-4 underline decoration-kryptonAmber/30 hover:decoration-kryptonAmber transition-all">
                 Meus Agendamentos
               </button>
             </div>
@@ -677,13 +688,13 @@
           <!-- Selo de Cuidado Técnico -->
           <div class="flex items-center gap-2 mb-4 bg-kryptonAmber/10 border border-kryptonAmber/20 py-1 px-3 rounded-full">
             <span class="w-1.5 h-1.5 rounded-full bg-emerald-500 animate-ping"></span>
-            <span class="font-title text-[8px] text-kryptonAmber tracking-[0.25em] uppercase font-bold">Reserva Confirmada</span>
+            <span data-i18n="voucher.badge" class="font-title text-[8px] text-kryptonAmber tracking-[0.25em] uppercase font-bold">Reserva Confirmada</span>
           </div>
 
-          <h3 class="font-title text-xl md:text-2xl font-bold uppercase tracking-tight text-white mb-2">
-            Ignindo sua Experiência
+          <h3 data-i18n="voucher.title" class="font-title text-xl md:text-2xl font-bold uppercase tracking-tight text-white mb-2">
+            Iniciando sua Experiência
           </h3>
-          <p class="font-body text-[11px] text-mutedPlat mb-6 max-w-sm">
+          <p data-i18n="voucher.subtitle" class="font-body text-[11px] text-mutedPlat mb-6 max-w-sm">
             Seu agendamento foi registrado com sucesso em nosso ateliê de preservação.
           </p>
 
@@ -693,33 +704,33 @@
             <div class="absolute top-0 left-0 w-[3px] h-full bg-[#DA6815]"></div>
             <div class="flex justify-between items-start">
               <div>
-                <span class="block font-title text-[8px] text-mutedPlat tracking-widest uppercase mb-0.5">Proprietário</span>
+                <span data-i18n="voucher.owner" class="block font-title text-[8px] text-mutedPlat tracking-widest uppercase mb-0.5">Proprietário</span>
                 <span id="vouch-nome" class="font-body text-xs font-semibold text-white">-</span>
               </div>
             </div>
 
             <div class="grid grid-cols-2 gap-4 border-y border-white/5 py-3">
               <div>
-                <span class="block font-title text-[8px] text-mutedPlat tracking-widest uppercase mb-0.5">Serviço Selecionado</span>
+                <span data-i18n="voucher.service" class="block font-title text-[8px] text-mutedPlat tracking-widest uppercase mb-0.5">Serviço Selecionado</span>
                 <span id="vouch-servico" class="font-body text-[11px] text-white font-medium">-</span>
               </div>
               <div>
-                <span class="block font-title text-[8px] text-mutedPlat tracking-widest uppercase mb-0.5">Técnico Encarregado</span>
+                <span data-i18n="voucher.pro" class="block font-title text-[8px] text-mutedPlat tracking-widest uppercase mb-0.5">Técnico Encarregado</span>
                 <span id="vouch-profissional" class="font-body text-[11px] text-white font-medium">-</span>
               </div>
             </div>
 
             <div>
-              <span class="block font-title text-[8px] text-mutedPlat tracking-widest uppercase mb-0.5">Cronometragem</span>
+              <span data-i18n="voucher.datetime" class="block font-title text-[8px] text-mutedPlat tracking-widest uppercase mb-0.5">Cronometragem</span>
               <span id="vouch-data-hora" class="font-body text-xs text-[#DA6815] font-bold">-</span>
             </div>
           </div>
 
           <div class="flex gap-4 w-full mt-6">
-            <button type="button" id="btn-voucher-new" class="hoverable flex-1 py-2.5 bg-kryptonAmber text-black hover:bg-white font-title text-[9px] tracking-widest uppercase font-bold rounded-lg transition-all">
+            <button type="button" id="btn-voucher-new" data-i18n="voucher.newBtn" class="hoverable flex-1 py-2.5 bg-kryptonAmber text-black hover:bg-white font-title text-[9px] tracking-widest uppercase font-bold rounded-lg transition-all">
               Nova Reserva
             </button>
-            <button type="button" id="btn-voucher-download" class="hoverable flex-1 py-2.5 border border-white/10 hover:border-kryptonAmber/40 bg-white/5 text-white font-title text-[9px] tracking-widest uppercase rounded-lg transition-all">
+            <button type="button" id="btn-voucher-download" data-i18n="voucher.closeBtn" class="hoverable flex-1 py-2.5 border border-white/10 hover:border-kryptonAmber/40 bg-white/5 text-white font-title text-[9px] tracking-widest uppercase rounded-lg transition-all">
               Fechar
             </button>
           </div>
@@ -737,7 +748,7 @@
         <div class="flex justify-between items-center border-b border-white/5 pb-4">
           <h3 class="font-title text-base font-bold text-white uppercase tracking-wider flex items-center gap-2">
             <span class="w-2 h-2 rounded-full bg-kryptonAmber"></span>
-            Relatório de Diagnóstico de Reservas
+            <span data-i18n="modalBookings.title">Relatório de Diagnóstico de Reservas</span>
           </h3>
           <button type="button" id="btn-close-bookings" class="hoverable w-8 h-8 rounded-full border border-white/10 flex items-center justify-center text-white hover:border-kryptonAmber/40 transition-all font-bold">✕</button>
         </div>
@@ -747,24 +758,24 @@
           <table class="w-full text-left font-body text-xs text-mutedPlat">
             <thead>
               <tr class="font-title text-[8px] tracking-widest uppercase border-b border-white/5 pb-2 text-white/50">
-                <th class="pb-2">Serviço</th>
-                <th class="pb-2">Técnico</th>
-                <th class="pb-2">Cronometragem</th>
-                <th class="pb-2 text-right">Ação</th>
+                <th class="pb-2" data-i18n="modalBookings.colService">Serviço</th>
+                <th class="pb-2" data-i18n="modalBookings.colPro">Técnico</th>
+                <th class="pb-2" data-i18n="modalBookings.colDatetime">Cronometragem</th>
+                <th class="pb-2 text-right" data-i18n="modalBookings.colAction">Ação</th>
               </tr>
             </thead>
             <tbody id="bookings-list-body">
               <!-- Injetado dinamicamente -->
             </tbody>
           </table>
-          <div id="no-bookings-message" class="hidden text-center py-8 text-mutedPlat font-title text-[10px] tracking-wider uppercase">
+          <div id="no-bookings-message" data-i18n="modalBookings.empty" class="hidden text-center py-8 text-mutedPlat font-title text-[10px] tracking-wider uppercase">
             Nenhum agendamento ativo encontrado nesta máquina.
           </div>
         </div>
 
         <div class="border-t border-white/5 pt-4 text-[9px] text-mutedPlat flex justify-between items-center">
-          <span>Sincronizado com Slotty Engine</span>
-          <button type="button" id="btn-clear-bookings" class="hoverable text-red-500 hover:text-red-400 font-title uppercase tracking-widest">Apagar Registros</button>
+          <span data-i18n="modalBookings.synced">Sincronizado com Slotty Engine</span>
+          <button type="button" id="btn-clear-bookings" data-i18n="modalBookings.clearBtn" class="hoverable text-red-500 hover:text-red-400 font-title uppercase tracking-widest">Apagar Registros</button>
         </div>
 
       </div>
@@ -782,19 +793,19 @@
 
         <!-- Conteúdo Interno -->
         <div class="relative z-10 max-w-2xl flex flex-col items-center">
-          <span class="font-title text-[10px] text-kryptonAmber tracking-[0.3em] uppercase mb-4 block">// AGENDAMENTO EXCLUSIVO</span>
+          <span data-i18n="contact.kicker" class="font-title text-[10px] text-kryptonAmber tracking-[0.3em] uppercase mb-4 block">// AGENDAMENTO EXCLUSIVO</span>
           
-          <h2 class="font-title text-2xl md:text-4xl lg:text-5xl font-bold text-white uppercase tracking-tight leading-tight mb-4 text-shadow-lg">
+          <h2 data-i18n="contact.title" class="font-title text-2xl md:text-4xl lg:text-5xl font-bold text-white uppercase tracking-tight leading-tight mb-4 text-shadow-lg">
             Ficou alguma dúvida? Entre em contato.
           </h2>
           
-          <p class="font-body text-xs md:text-sm text-mutedPlat leading-relaxed mb-8 max-w-lg">
+          <p data-i18n="contact.subtitle" class="font-body text-xs md:text-sm text-mutedPlat leading-relaxed mb-8 max-w-lg">
             Descubra o verdadeiro potencial estético do seu automóvel. Agende seu atendimento particular com nossos especialistas técnicos.
-</p>
+          </p>
 
           <!-- Botão Magnético de Contato -->
           <a href="https://wa.me/5548999999999" target="_blank" id="magnetic-contact-btn" class="hoverable inline-flex items-center gap-4 bg-white hover:bg-zinc-100 text-black font-title text-[10px] tracking-[0.2em] uppercase pl-6 pr-2 py-2 rounded-full transition-all duration-300 shadow-2xl group">
-            <span>Iniciar Atendimento</span>
+            <span data-i18n="contact.cta">Iniciar Atendimento</span>
             <span class="w-8 h-8 rounded-full bg-black text-white flex items-center justify-center transition-transform group-hover:translate-x-1 duration-300">
               ➔
             </span>
@@ -820,9 +831,9 @@
           <div class="flex items-center gap-3">
             <img src="assets/img/logo branca.webp" alt="Krypton Car Logo" class="h-6">
             <span class="w-1.5 h-1.5 rounded-full bg-kryptonAmber animate-pulse"></span>
-            <span class="font-title text-[8px] tracking-[0.3em] uppercase text-zinc-500 font-bold">Estúdio de Preservação</span>
+            <span data-i18n="footer.studioTag" class="font-title text-[8px] tracking-[0.3em] uppercase text-zinc-500 font-bold">Estúdio de Preservação</span>
           </div>
-          <p class="text-zinc-500 leading-relaxed max-w-sm text-[13px]">
+          <p data-i18n="footer.about" class="text-zinc-500 leading-relaxed max-w-sm text-[13px]">
             Muito além de estética, elevamos a conservação de automóveis de luxo ao estado de arte técnica. Processos artesanais e telemetria precisa para cada milímetro do seu veículo.
           </p>
           
@@ -842,47 +853,47 @@
 
         <!-- Coluna Navegação (2 Colunas do Grid) -->
         <div class="lg:col-span-2 flex flex-col items-start gap-5">
-          <span class="font-title text-[9px] text-white tracking-[0.25em] uppercase font-bold border-b border-kryptonAmber/25 pb-1">Navegação</span>
+          <span data-i18n="footer.navTitle" class="font-title text-[9px] text-white tracking-[0.25em] uppercase font-bold border-b border-kryptonAmber/25 pb-1">Navegação</span>
           <div class="flex flex-col gap-3 font-title text-[9px] uppercase tracking-widest text-zinc-500">
-            <a href="#hero" class="hoverable hover:text-white hover:translate-x-1 transition-all duration-300">Início</a>
-            <a href="#manifesto" class="hoverable hover:text-white hover:translate-x-1 transition-all duration-300">Manifesto</a>
-            <a href="#servicos" class="hoverable hover:text-white hover:translate-x-1 transition-all duration-300">Serviços</a>
-            <a href="#anatomia" class="hoverable hover:text-white hover:translate-x-1 transition-all duration-300">Anatomia</a>
-            <a href="#experiencia-cinema" class="hoverable hover:text-white hover:translate-x-1 transition-all duration-300">Filme</a>
-            <a href="#agendamento" class="hoverable hover:text-white hover:translate-x-1 transition-all duration-300">Agendamento</a>
-            <a href="#contato" class="hoverable hover:text-white hover:translate-x-1 transition-all duration-300">Contato</a>
+            <a href="#hero" data-i18n="nav.home" class="hoverable hover:text-white hover:translate-x-1 transition-all duration-300">Início</a>
+            <a href="#manifesto" data-i18n="nav.manifesto" class="hoverable hover:text-white hover:translate-x-1 transition-all duration-300">Manifesto</a>
+            <a href="#servicos" data-i18n="nav.services" class="hoverable hover:text-white hover:translate-x-1 transition-all duration-300">Serviços</a>
+            <a href="#anatomia" data-i18n="nav.anatomy" class="hoverable hover:text-white hover:translate-x-1 transition-all duration-300">Anatomia</a>
+            <a href="#experiencia-cinema" data-i18n="nav.film" class="hoverable hover:text-white hover:translate-x-1 transition-all duration-300">Filme</a>
+            <a href="#agendamento" data-i18n="nav.booking" class="hoverable hover:text-white hover:translate-x-1 transition-all duration-300">Agendamento</a>
+            <a href="#contato" data-i18n="nav.contact" class="hoverable hover:text-white hover:translate-x-1 transition-all duration-300">Contato</a>
           </div>
         </div>
 
         <!-- Coluna Funcionamento (2 Colunas do Grid) -->
         <div class="lg:col-span-2 flex flex-col items-start gap-5">
-          <span class="font-title text-[9px] text-white tracking-[0.25em] uppercase font-bold border-b border-kryptonAmber/25 pb-1">Horários</span>
+          <span data-i18n="footer.hoursTitle" class="font-title text-[9px] text-white tracking-[0.25em] uppercase font-bold border-b border-kryptonAmber/25 pb-1">Horários</span>
           <div class="flex flex-col gap-3.5 text-zinc-500 text-[11px]">
             <p class="leading-relaxed">
-              <strong class="text-zinc-300 block font-title text-[8px] tracking-wider uppercase mb-0.5">Segunda a Sexta</strong>
-              08:00h às 19:00h
+              <strong data-i18n="footer.monFri" class="text-zinc-300 block font-title text-[8px] tracking-wider uppercase mb-0.5">Segunda a Sexta</strong>
+              <span data-i18n="footer.monFriHours">08:00h às 19:00h</span>
             </p>
             <p class="leading-relaxed">
-              <strong class="text-zinc-300 block font-title text-[8px] tracking-wider uppercase mb-0.5">Sábados</strong>
-              08:00h às 13:00h
+              <strong data-i18n="footer.sat" class="text-zinc-300 block font-title text-[8px] tracking-wider uppercase mb-0.5">Sábados</strong>
+              <span data-i18n="footer.satHours">08:00h às 13:00h</span>
             </p>
             <p class="leading-relaxed">
-              <strong class="text-zinc-300 block font-title text-[8px] tracking-wider uppercase mb-0.5">Domingos</strong>
-              Fechado (Particular)
+              <strong data-i18n="footer.sun" class="text-zinc-300 block font-title text-[8px] tracking-wider uppercase mb-0.5">Domingos</strong>
+              <span data-i18n="footer.sunHours">Fechado (Particular)</span>
             </p>
           </div>
         </div>
 
         <!-- Coluna Endereço e Contatos (3 Colunas do Grid) -->
         <div class="lg:col-span-3 flex flex-col items-start gap-5">
-          <span class="font-title text-[9px] text-white tracking-[0.25em] uppercase font-bold border-b border-kryptonAmber/25 pb-1">Ateliê Particular</span>
+          <span data-i18n="footer.atelierTitle" class="font-title text-[9px] text-white tracking-[0.25em] uppercase font-bold border-b border-kryptonAmber/25 pb-1">Ateliê Particular</span>
           <div class="flex flex-col gap-4 text-zinc-500 text-[11px]">
             <p class="leading-relaxed">
               Rodovia SC-401, Km 5, Business Park<br>
-              Florianópolis, SC — Brasil
+              <span data-i18n="footer.cityCountry">Florianópolis, SC — Brasil</span>
             </p>
             <div class="flex flex-col gap-1">
-              <span class="text-kryptonAmber font-title text-[8px] tracking-widest uppercase">Canal Direto</span>
+              <span data-i18n="footer.directChannel" class="text-kryptonAmber font-title text-[8px] tracking-widest uppercase">Canal Direto</span>
               <a href="mailto:contato@kryptoncar.com.br" class="hoverable hover:text-white text-zinc-400 font-title text-[9px] tracking-widest transition-colors">contato@kryptoncar.com.br</a>
               <a href="https://wa.me/5548999999999" target="_blank" class="hoverable hover:text-white text-zinc-400 font-title text-[9px] tracking-widest transition-colors">+55 (48) 99999-9999</a>
             </div>
@@ -894,11 +905,11 @@
       <!-- Barra de Rodapé / Direitos Autorais com Design Clean e Premium -->
       <div class="pt-10 flex flex-col sm:flex-row justify-between items-center gap-8 text-[9px] font-title tracking-[0.2em] uppercase text-zinc-600">
         <div class="flex flex-wrap justify-center sm:justify-start gap-x-6 gap-y-2">
-          <span>© 2026 KRYPTON CAR. Todos os direitos reservados.</span>
+          <span data-i18n="footer.rights">© 2026 KRYPTON CAR. Todos os direitos reservados.</span>
           <span class="hidden md:inline text-zinc-800">|</span>
-          <a href="#" class="hoverable hover:text-zinc-400 transition-colors">Termos de Privacidade</a>
+          <a href="#" data-i18n="footer.privacy" class="hoverable hover:text-zinc-400 transition-colors">Termos de Privacidade</a>
           <span class="hidden md:inline text-zinc-800">|</span>
-          <a href="#" class="hoverable hover:text-zinc-400 transition-colors">Preservação Técnica</a>
+          <a href="#" data-i18n="footer.tech" class="hoverable hover:text-zinc-400 transition-colors">Preservação Técnica</a>
         </div>
         
         <!-- Botão Voltar ao Topo Magnético -->
@@ -922,8 +933,8 @@
     <!-- Header do Popup -->
     <div class="w-full flex justify-between items-center px-6 py-4 z-50 bg-gradient-to-b from-black to-transparent">
       <div class="flex flex-col">
-        <span class="font-title text-[9px] text-kryptonAmber tracking-[0.25em] uppercase font-bold">Modo de Interação</span>
-        <span class="font-body text-[9px] text-zinc-500">Deslize o dedo para limpar o veículo</span>
+        <span data-i18n="mobileClean.mode" class="font-title text-[9px] text-kryptonAmber tracking-[0.25em] uppercase font-bold">Modo de Interação</span>
+        <span data-i18n="mobileClean.instruction" class="font-body text-[9px] text-zinc-500">Deslize o dedo para limpar o veículo</span>
       </div>
       <button type="button" id="btn-close-cleaning" class="w-8 h-8 rounded-full border border-white/20 flex items-center justify-center text-white hover:border-kryptonAmber/60 font-bold bg-black/40">✕</button>
     </div>
@@ -942,8 +953,8 @@
 
     <!-- Footer do Popup -->
     <div class="w-full flex justify-between items-center px-6 py-4 z-50 bg-gradient-to-t from-black to-transparent">
-      <span class="font-title text-[8px] text-zinc-500 tracking-widest uppercase">Toque e deslize sobre o carro</span>
-      <button type="button" id="popup-reset-btn" class="px-4 py-2 border border-white/10 bg-black/40 text-zinc-400 hover:text-white rounded-full text-[8px] font-title uppercase tracking-widest">
+      <span data-i18n="mobileClean.hint" class="font-title text-[8px] text-zinc-500 tracking-widest uppercase">Toque e deslize sobre o carro</span>
+      <button type="button" id="popup-reset-btn" data-i18n="hero.resetBtn" class="px-4 py-2 border border-white/10 bg-black/40 text-zinc-400 hover:text-white rounded-full text-[8px] font-title uppercase tracking-widest">
         [ Sujar Novamente ]
       </button>
     </div>

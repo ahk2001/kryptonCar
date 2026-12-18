@@ -52,7 +52,7 @@
 
     /* Rótulo "LIMPAR" no cursor personalizado */
     #custom-cursor-ring::after {
-      content: 'LIMPAR';
+      content: attr(data-clean-label);
       position: absolute;
       left: 50%;
       top: calc(100% + 8px);
